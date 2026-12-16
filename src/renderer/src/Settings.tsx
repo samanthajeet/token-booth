@@ -92,6 +92,14 @@ export function Settings(props: Props) {
           </button>
         </div>
       </div>
+
+      <footer className="tb-settings-footer">
+        <span>Made by Samantha Jeet</span>
+        <span aria-hidden="true">·</span>
+        <button type="button" className="tb-link" onClick={() => window.tokenBooth.openAbout()}>
+          About Token Booth<span aria-hidden="true"> ↗</span>
+        </button>
+      </footer>
     </section>
   );
 }
