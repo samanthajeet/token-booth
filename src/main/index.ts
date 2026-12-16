@@ -11,6 +11,7 @@ const REFRESH_MS = 10_000;
 const UPDATE_CHECK_MS = 24 * 60 * 60 * 1000;
 const FIRST_UPDATE_CHECK_MS = 15_000;
 const SKIN_GUIDE_URL = 'https://github.com/samanthajeet/token-booth/blob/main/SKINS.md';
+const ABOUT_URL = 'https://github.com/samanthajeet/token-booth';
 
 interface Settings {
   skinId: string;
@@ -260,6 +261,7 @@ app.whenReady().then(() => {
     }
   });
   ipcMain.on('open-skin-guide', () => void shell.openExternal(SKIN_GUIDE_URL));
+  ipcMain.on('open-about', () => void shell.openExternal(ABOUT_URL));
   ipcMain.on('set-check-for-updates', (_e, on: unknown) => {
     if (typeof on !== 'boolean') return;
     settings.checkForUpdates = on;

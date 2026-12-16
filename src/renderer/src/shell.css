@@ -201,6 +201,14 @@ body,
   color: var(--tb-muted);
 }
 
+.tb-settings-footer {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 11.5px;
+  color: var(--tb-muted);
+}
+
 .tb-settings-body {
   flex: 1;
   display: flex;
